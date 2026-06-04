@@ -1,0 +1,19 @@
+{
+  "id": "fb8ed0fe-4dbd-4004-83a6-350610eb9ed0",
+  "createdAt": "2026-06-04T14:45:52.082Z",
+  "region": {
+    "code": "MSK",
+    "name": "Москва"
+  },
+  "item": {
+    "id": 13,
+    "name": "Гипсокартон Волма ГКЛ 2500х1200х12.5 мм",
+    "category": "Гипсокартон",
+    "unit": "лист"
+  },
+  "quantity": 1,
+  "unitPrice": 360,
+  "discount": 0,
+  "total": 360,
+  "currency": "RUB"
+}

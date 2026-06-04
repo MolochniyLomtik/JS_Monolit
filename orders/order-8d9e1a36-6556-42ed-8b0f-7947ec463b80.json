@@ -1,0 +1,19 @@
+{
+  "id": "8d9e1a36-6556-42ed-8b0f-7947ec463b80",
+  "createdAt": "2026-06-04T14:38:39.996Z",
+  "region": {
+    "code": "MSK",
+    "name": "Москва"
+  },
+  "item": {
+    "id": 3,
+    "name": "Утеплитель ТехноНИКОЛЬ Роклайт 50 мм",
+    "category": "Утеплитель",
+    "unit": "упак."
+  },
+  "quantity": 5,
+  "unitPrice": 980,
+  "discount": 0,
+  "total": 4900,
+  "currency": "RUB"
+}

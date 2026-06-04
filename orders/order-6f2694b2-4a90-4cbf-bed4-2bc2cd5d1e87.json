@@ -1,0 +1,19 @@
+{
+  "id": "6f2694b2-4a90-4cbf-bed4-2bc2cd5d1e87",
+  "createdAt": "2026-06-04T14:44:06.369Z",
+  "region": {
+    "code": "KRD",
+    "name": "Краснодар"
+  },
+  "item": {
+    "id": 2,
+    "name": "Утеплитель Кнауф ТеплоКНАУФ 50 мм",
+    "category": "Утеплитель",
+    "unit": "упак."
+  },
+  "quantity": 1,
+  "unitPrice": 1300,
+  "discount": 0,
+  "total": 1300,
+  "currency": "RUB"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "6ba72cf1-c80d-419a-933f-898eb7fdb671",
+  "createdAt": "2026-06-04T14:44:33.500Z",
+  "region": {
+    "code": "MSK",
+    "name": "Москва"
+  },
+  "item": {
+    "id": 2,
+    "name": "Утеплитель Кнауф ТеплоКНАУФ 50 мм",
+    "category": "Утеплитель",
+    "unit": "упак."
+  },
+  "quantity": 1,
+  "unitPrice": 900,
+  "discount": 0,
+  "total": 900,
+  "currency": "RUB"
+}

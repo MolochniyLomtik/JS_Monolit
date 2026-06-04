@@ -1,0 +1,19 @@
+{
+  "id": "d86d8b10-16a0-48db-8a4c-791d452fae22",
+  "createdAt": "2026-06-04T14:46:52.957Z",
+  "region": {
+    "code": "SPB",
+    "name": "Санкт-Петербург"
+  },
+  "item": {
+    "id": 1,
+    "name": "Утеплитель Роквул Скандик 50 мм",
+    "category": "Утеплитель",
+    "unit": "упак."
+  },
+  "quantity": 1,
+  "unitPrice": 1075,
+  "discount": 0,
+  "total": 1075,
+  "currency": "RUB"
+}

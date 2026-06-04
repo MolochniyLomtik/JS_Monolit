@@ -1,0 +1,19 @@
+{
+  "id": "6d2a2205-3953-46c4-a179-2b7a65955cd5",
+  "createdAt": "2026-06-04T14:42:18.372Z",
+  "region": {
+    "code": "SPB",
+    "name": "Санкт-Петербург"
+  },
+  "item": {
+    "id": 2,
+    "name": "Утеплитель Кнауф ТеплоКНАУФ 50 мм",
+    "category": "Утеплитель",
+    "unit": "упак."
+  },
+  "quantity": 2,
+  "unitPrice": 860,
+  "discount": 0,
+  "total": 1720,
+  "currency": "RUB"
+}
